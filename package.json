@@ -1,0 +1,43 @@
+{
+  "name": "@spectr/solidity-security-auditor",
+  "version": "1.0.0",
+  "description": "A powerful CLI tool that scans Solidity smart contracts for common security vulnerabilities using AST analysis. Built by SPECTR.",
+  "main": "src/index.js",
+  "bin": {
+    "spectr-audit": "./bin/cli.js"
+  },
+  "scripts": {
+    "audit": "node bin/cli.js scan",
+    "audit:examples": "node bin/cli.js scan examples/",
+    "report": "node bin/cli.js report examples/ --output report.json",
+    "test": "node --test test/",
+    "lint": "eslint src/ bin/"
+  },
+  "keywords": [
+    "solidity",
+    "security",
+    "audit",
+    "smart-contract",
+    "vulnerability",
+    "reentrancy",
+    "ethereum",
+    "blockchain",
+    "static-analysis",
+    "spectr"
+  ],
+  "author": "SPECTR",
+  "license": "MIT",
+  "dependencies": {
+    "@solidity-parser/parser": "^0.18.0",
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0",
+    "glob": "^10.3.10"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/spectr/solidity-security-auditor"
+  }
+}
